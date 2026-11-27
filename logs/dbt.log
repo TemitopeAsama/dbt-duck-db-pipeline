@@ -1,0 +1,13 @@
+==================== 2026-11-27T07:31:38.806406Z | 01a21bea-bea3-7df2-90e1-5e27c73e5941 ====================
+07:31:38.811575 [info ]: Installing dbt project and profile setup
+07:31:38.823487 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+07:31:38.825018 [info ]: Success Project created successfully!
+07:31:38.825229 [info ]: Info Project name: analytics
+07:31:38.825250 [info ]: Info Project directory: analytics
+07:31:46.026608 [info ]: Info Setting up your profile...
+07:31:46.043942 [info ]: Loading ~/.dbt/profiles.yml
+07:31:46.055782 [info ]: Info Creating new profile...
+07:32:22.969915 [error]: [IoError (dbt1001)]: Failed to get adapter selection: IO error: read interrupted
+07:32:23.131768 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error [44.3s]
