@@ -1,0 +1,8 @@
+sources:
+  - name: analytics
+    tables:
+      - name: job_postings
+        description: One row per job_posting scrape, raw from pipeline
+        config:
+          external_location: "read_parquet('../data/raw/raw_job_postings_*.parquet')"
+
